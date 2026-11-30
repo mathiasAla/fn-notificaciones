@@ -1,0 +1,15 @@
+{
+  "Records": [
+    {
+      "messageId": "prueba-001",
+      "receiptHandle": "prueba",
+      "body": "{\"prestamoId\":1,\"usuarioId\":1,\"libroId\":3,\"fechaDevolucionEstimada\":\"2026-12-13\"}",
+      "attributes": {},
+      "messageAttributes": {},
+      "md5OfBody": "",
+      "eventSource": "aws:sqs",
+      "eventSourceARN": "arn:aws:sqs:us-east-1:123456789012:educa-prestamos-avisos",
+      "awsRegion": "us-east-1"
+    }
+  ]
+}
